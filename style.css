@@ -1,0 +1,102 @@
+body
+{
+    font-family: Arial;
+    background: url("https://www.pathrecruitment.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBL3RKT3c9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--ad7bc47470854336196db2e3578b3bf971b98278/Interview.png")no-repeat center center/cover;
+
+    text-align: center;
+}
+
+.container
+{
+    background: var(--radius);
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+table
+{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,2);
+}
+
+th
+{
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+
+td
+{
+    padding: 10px;
+}
+
+tr:nth-child(odd)
+{
+    background-color: #f2f2f2;
+}
+
+tr:nth-child(even)
+{
+    background-color: #f8dfa8;
+}
+
+tr:hover
+{
+    background-color: #f8b267;
+}
+
+input
+{
+    padding: 8px;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgb(129, 74, 74)
+
+}
+
+button
+{
+    padding: 10px 15px;
+    background: #4CAF50;
+    border: none;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 1px 1px 1px rgb(225, 233, 225);
+}
+
+button:hover
+{
+    background: #2e8b57;
+}
+
+.logo-slider {
+    width: 100%;
+    overflow: hidden;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+
+.logo-track {
+    display: flex;
+    width: calc(200px * 10); 
+    animation: scroll 20s linear infinite;
+}
+
+.logo-track img {
+    width: 200px;
+    margin: 0 40px;
+    transition: transform 0.3s;
+}
+
+.logo-track img:hover {
+    transform: scale(1.2);
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}

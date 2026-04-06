@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students Campus Drive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Students Campus Drive</h1>
+<input type="text" id="searchBox" class="input-box" placeholder="Search..." onkeyup="searchTable()">
+
+
+<div class="container">
+
+<h3>Students Attended: <span id="count">4</span></h3>
+
+<table id="studentTable">
+    <thead>
+        <tr>
+            <th>Student Name</th>
+            <th>Company</th>
+        </tr>
+    </thead>
+
+    <tbody id="tableBody">
+        <tr><td>Anitha</td><td>Infosys</td></tr>
+        <tr><td>Karthik</td><td>TCS</td></tr>
+        <tr><td>Ravi</td><td>Wipro</td></tr>
+        <tr><td>Divya</td><td>Accenture</td></tr>
+        <tr><td>Nivetha</td><td>Wipro</td></tr>
+        <tr><td>Bhuvaneswari</td><td>TCS</td></tr>
+        <tr><td>Hariharan</td><td>Infosys</td></tr>
+        <tr><td>Mageshwaran</td><td>TCS</td></tr>
+    </tbody>
+
+</table>
+
+<h3>Add New Student</h3>
+
+<input type="text" id="name" placeholder="Enter Student Name">
+<input type="text" id="company" placeholder="Enter Company Name">
+<br><br>
+<button onclick="addStudent()">Add Student</button>
+<button onclick="loadData()">Load More Students</button>
+<br><br>
+<button onclick="downloadPDF()">Download PDF</button>
+</div>
+
+<br><br>
+<h1>Placement company</h1>
+<div class="logo-slider">
+    <div class="logo-track">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/ZOHO_New.png" alt="Zoho">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Tata_Consultancy_Services_old_logo.svg/1280px-Tata_Consultancy_Services_old_logo.svg.png" alt="TCS">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Infosys_Consulting_Logo.png" alt="Infosys">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Wipro_Primary_Logo_Color_RGB.svg/1280px-Wipro_Primary_Logo_Color_RGB.svg.png" alt="Wipro">
+        <img src="https://cdn-ilbcdff.nitrocdn.com/JgOvpvhzStogXXzLzZDAWwPaqtQyBzwX/assets/images/optimized/rev-f2d963c/www.eisgroup.com/wp-content/uploads/2025/07/Accenture-1.png" alt="Accenture">
+    </div>
+</div>
+
+
+<br><br>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.min.js"></script>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
